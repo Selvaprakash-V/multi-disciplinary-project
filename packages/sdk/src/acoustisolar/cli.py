@@ -1,6 +1,8 @@
 import argparse
 from acoustisolar.client import AcoustiSolar
 
+import utils.transport
+import utils.session
 def main():
     parser = argparse.ArgumentParser(
         prog="acoustisolar",
